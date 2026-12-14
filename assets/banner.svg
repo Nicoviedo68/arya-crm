@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-labelledby="aryaTitle aryaDesc">
+  <title id="aryaTitle">Arya — CRM omnicanal con IA y panel de supervisión</title>
+  <desc id="aryaDesc">Banner de Arya, CRM y contact center omnicanal de Cortech, con canales, asistencia de IA y panel de supervisión.</desc>
+  <defs>
+    <linearGradient id="bgSheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#040814"/>
+      <stop offset="100%" stop-color="#120a22"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc">
+        <animate attributeName="stop-color" values="#f8fafc;#e0f9ff;#f8fafc" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="48%" stop-color="#67e8f9">
+        <animate attributeName="stop-color" values="#67e8f9;#c4b5fd;#67e8f9" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a78bfa">
+        <animate attributeName="stop-color" values="#a78bfa;#22d3ee;#a78bfa" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#a78bfa" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1" fill="#9bdfee" opacity="0.16"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <style>
+      .word { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+      @media (prefers-reduced-motion: reduce) {
+        .motion { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#bgSheen)"/>
+  <rect width="1200" height="460" fill="url(#dots)"/>
+  <rect width="1200" height="4" fill="url(#barGrad)"/>
+
+  <g class="motion" opacity="0.9">
+    <ellipse cx="180" cy="380" rx="220" ry="120" fill="url(#orbCyan)" filter="url(#soft)">
+      <animate attributeName="cx" values="160;230;160" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="80" rx="200" ry="110" fill="url(#orbViolet)" filter="url(#soft)">
+      <animate attributeName="cy" values="70;120;70" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <g class="word">
+    <text x="64" y="118" fill="#22d3ee" font-size="15" font-weight="700" letter-spacing="4.5">CORTECH</text>
+    <text x="64" y="214" fill="url(#nameGrad)" font-size="92" font-weight="700" letter-spacing="-1.5">Arya</text>
+    <text x="66" y="268" fill="#dbeafe" font-size="26" font-weight="600">CRM omnicanal con IA</text>
+    <text x="66" y="304" fill="#ddd6fe" font-size="26" font-weight="600">y panel de supervisión</text>
+  </g>
+
+  <g class="mono" font-size="13" font-weight="700">
+    <rect x="64" y="338" width="158" height="32" rx="16" fill="#071422" stroke="#22d3ee" stroke-opacity="0.7"/>
+    <circle cx="84" cy="354" r="4" fill="#22d3ee">
+      <animate class="motion" attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="98" y="359" fill="#a5f3fc">En producción</text>
+
+    <rect x="234" y="338" width="132" height="32" rx="16" fill="#120c22" stroke="#a78bfa" stroke-opacity="0.8"/>
+    <text x="252" y="359" fill="#ddd6fe">Demo en vivo</text>
+
+    <rect x="378" y="338" width="142" height="32" rx="16" fill="#071422" stroke="#334155"/>
+    <text x="396" y="359" fill="#cbd5e1">Contact center</text>
+  </g>
+
+  <g transform="translate(690 58)">
+    <rect x="0" y="0" width="450" height="344" rx="22" fill="#07111f" fill-opacity="0.92" stroke="url(#panelStroke)" stroke-width="1.4"/>
+    <text class="word" x="28" y="42" fill="#94a3b8" font-size="13" font-weight="700" letter-spacing="1.6">FLUJO EN PRODUCCIÓN</text>
+    <text class="word" x="292" y="42" fill="#22d3ee" font-size="13" font-weight="700">Cortech</text>
+
+    <g class="word" font-size="15" font-weight="600">
+      <rect x="28" y="68" width="184" height="46" rx="12" fill="#0b1c30" stroke="#164e63"/>
+      <circle cx="52" cy="91" r="6" fill="#22c55e"/>
+      <text x="70" y="96" fill="#ecfeff">WhatsApp</text>
+
+      <rect x="28" y="126" width="184" height="46" rx="12" fill="#0b1c30" stroke="#164e63"/>
+      <circle cx="52" cy="149" r="6" fill="#a78bfa"/>
+      <text x="70" y="154" fill="#ecfeff">Redes sociales</text>
+
+      <rect x="28" y="184" width="184" height="46" rx="12" fill="#0b1c30" stroke="#164e63"/>
+      <circle cx="52" cy="207" r="6" fill="#22d3ee"/>
+      <text x="70" y="212" fill="#ecfeff">Voz · WebRTC</text>
+    </g>
+
+    <path class="motion" d="M212 91 H250 M212 149 H250 M212 207 H250" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-dasharray="5 7" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="0;-48" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M212 91 H250 M212 149 H250 M212 207 H250" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" opacity="0.25"/>
+
+    <g class="word">
+      <rect x="250" y="108" width="172" height="92" rx="16" fill="#102033" stroke="#22d3ee" stroke-opacity="0.85"/>
+      <text x="268" y="142" fill="#f8fafc" font-size="22" font-weight="700">CRM Arya</text>
+      <text x="268" y="166" fill="#a5f3fc" font-size="12" font-weight="600">PHP · MySQL · bandeja</text>
+      <text x="268" y="184" fill="#c4b5fd" font-size="12" font-weight="600">OpenAI y n8n</text>
+    </g>
+
+    <path class="motion" d="M336 200 V248" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" values="0;-40" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+
+    <g class="word" font-size="14" font-weight="600">
+      <rect x="250" y="248" width="172" height="68" rx="16" fill="#161028" stroke="#a78bfa" stroke-opacity="0.85"/>
+      <text x="268" y="276" fill="#f5f3ff">Panel OCP</text>
+      <text x="268" y="296" fill="#ddd6fe" font-size="12" font-weight="600">KPIs y agentes</text>
+    </g>
+
+  </g>
+</svg>

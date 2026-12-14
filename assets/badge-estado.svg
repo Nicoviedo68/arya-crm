@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="28" viewBox="0 0 148 28" role="img" aria-label="Estado: En producción">
+  <title>Estado: En producción</title>
+  <rect width="148" height="28" rx="14" fill="#040814"/>
+  <rect x="0.5" y="0.5" width="147" height="27" rx="13.5" fill="none" stroke="#22d3ee"/>
+  <circle cx="16" cy="14" r="4" fill="#22d3ee"/>
+  <text x="80" y="18.5" text-anchor="middle" fill="#a5f3fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">En producción</text>
+</svg>
